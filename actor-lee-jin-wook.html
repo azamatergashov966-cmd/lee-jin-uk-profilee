@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lee Jin-wook – Profile</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #e2e8f0;
+            min-height: 100vh;
+        }
+        header {
+            background: linear-gradient(to right, #1e40af, #3b82f6);
+            text-align: center;
+            padding: 120px 20px 80px;
+            position: relative;
+            overflow: hidden;
+        }
+        header::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 20% 30%, rgba(255,255,255,0.12) 0%, transparent 60%);
+            pointer-events: none;
+        }
+        h1 {
+            font-size: 5rem;
+            font-weight: 800;
+            color: white;
+            text-shadow: 0 8px 30px rgba(0,0,0,0.7);
+            letter-spacing: -1px;
+        }
+        header p {
+            font-size: 1.5rem;
+            opacity: 0.9;
+            margin-top: 12px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: -80px auto 80px;
+            padding: 0 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .card {
+            background: rgba(30,41,59,0.94);
+            border-radius: 24px;
+            padding: 50px;
+            margin-bottom: 50px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(59,130,246,0.25);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+        .card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 30px 80px rgba(59,130,246,0.4);
+        }
+
+        h2 {
+            font-size: 2.8rem;
+            color: #93c5fd;
+            margin-bottom: 30px;
+            position: relative;
+            display: inline-block;
+        }
+        h2::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background: #3b82f6;
+            border-radius: 2px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+            transition: all 0.5s cubic-bezier(0.23,1,0.32,1);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+        }
+        .gallery-item:hover {
+            transform: translateY(-16px) scale(1.02);
+            box-shadow: 0 30px 70px rgba(59,130,246,0.5);
+        }
+        .gallery-item:hover img {
+            transform: scale(1.15);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 40px 0;
+            background: rgba(15,23,42,0.7);
+            border-radius: 16px;
+            overflow: hidden;
+        }
+        th, td {
+            padding: 20px;
+            border: 1px solid rgba(51,65,85,0.6);
+            text-align: left;
+        }
+        th {
+            background: linear-gradient(to right, #1e40af, #3b82f6);
+            color: white;
+            font-weight: 600;
+        }
+
+        blockquote {
+            background: rgba(59,130,246,0.12);
+            border-left: 6px solid #3b82f6;
+            padding: 30px 40px;
+            margin: 40px 0;
+            border-radius: 12px;
+            font-style: italic;
+            font-size: 1.2rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 80px 20px 40px;
+            background: #0f172a;
+            color: #94a3b8;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Галерея -->
+    <div class="card">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <!-- Суреттерді өзіңіздің URL-мен ауыстырыңыз -->
+            <div class="gallery-item"><img src="https://static.toiimg.com/thumb/msid-125165995,width-1280,height-720,resizemode-4/125165995.jpg" alt="LACMA 2025"></div>
+            <div class="gallery-item"><img src="https://www.allkpop.com/upload/2025/11/content/090035/web_data/allkpop_1762667165_akpp16.png" alt="Bearded 2025"></div>
+            <div class="gallery-item"><img src="https://0.soompi.io/wp-content/uploads/2025/06/30002154/Beyond-the-Bar-lee-jin-uk-1.jpeg" alt="Beyond the Bar"></div>
+            <div class="gallery-item"><img src="https://m.media-amazon.com/images/M/MV5BMWM1MjBlNWQtZGI1MS00YmM4LWJmZGItMjFkNGEzZmFmMmEyXkEyXkFqcGc@._V1_.jpg" alt="Suit"></div>
+            <div class="gallery-item"><img src="https://m.media-amazon.com/images/M/MV5BZDAwMTM5NjMtZDdlNS00ZTNiLTk4OTItODA0Y2RlYzRlM2EzXkEyXkFqcGc@._V1_.jpg" alt="Sweet Home"></div>
+        </div>
+    </div>
+
+    <!-- Био, карьера, фильмография, жеке өмір бөлімдерін осы жерге қосыңыз -->
+    <!-- Мысалы: -->
+    <div class="card">
+        <h2>Bio</h2>
+        <!-- Өзіңіздің мәтініңізді қойыңыз -->
+        <p>Мұнда био мәтініңіз болады...</p>
+    </div>
+
+    <div class="card">
+        <h2>Career</h2>
+        <p>Мұнда мансап туралы мәлімет...</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 • Design for Lee Jin-wook Fan Page</p>
+</footer>
+
+</body>
+</html>
